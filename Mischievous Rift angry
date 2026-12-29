@@ -44,8 +44,8 @@ local function stopRolling()
 	rolling = false
 end
 
-local SOUND_START = "https://github.com/cakmay227-svg/random/raw/refs/heads/main/XRecorder_Edited_20260628_02.mp3?raw=true"
-local SOUND_HIT   = "https://github.com/cakmay227-svg/random/raw/refs/heads/main/XRecorder_Edited_20260628_03.mp3?raw=true"
+local SOUND_START = "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/XRecorder_Edited_20260628_02.mp3?raw=true"
+local SOUND_HIT   = "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/XRecorder_Edited_20260628_03.mp3?raw=true"
 
 local function playGitSound(model, url, name, volume)
 	local function GitAud(soundgit, filename)
@@ -426,7 +426,7 @@ task.spawn(function()
 
 		soundRef = Instance.new("Sound")
 		soundRef.SoundId = GitAud(
-			"https://github.com/cakmay227-svg/random/raw/refs/heads/main/XRecorder_Edited_20260628_01.mp3?raw=true",
+			"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/XRecorder_Edited_20260628_01.mp3?raw=true",
 			"Blaa"
 		)
 		soundRef.Parent = model.PrimaryPart

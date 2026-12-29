@@ -36,7 +36,7 @@ function CustomGitSound(url, _, filename)
 end
 
 CustomGitSound(
-	"https://github.com/cakmay227-svg/random/raw/refs/heads/main/video_to_mp3_0724_1448%20(1).mp3",
+	"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/video_to_mp3_0724_1448%20(1).mp3",
 	1,
 	"tfffvvg"
 )
@@ -146,7 +146,7 @@ local function ShowCaption(text, color)
 	MainGame.caption(text, true)
 end
 
-CustomGitSound('https://github.com/cakmay227-svg/random/raw/refs/heads/main/sam%20(13).mp3?raw=true', 1, ' 55____))')
+CustomGitSound('https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/sam%20(13).mp3?raw=true', 1, ' 55____))')
 
 game.Players.LocalPlayer:WaitForChild('PlayerGui').MainUI.MainFrame.Caption.TextColor3 = Color3.fromRGB(255, 3, 251)
 
@@ -159,10 +159,10 @@ for i = 5, 1, -1 do
 end
 
 if not u7:GetAttribute('Hiding') and u8 == true then
-CustomGitSound('https://github.com/cakmay227-svg/random/raw/refs/heads/main/sam%20(16).mp3?raw=true', 1, ' LierVoiceline2')
+CustomGitSound('https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/sam%20(16).mp3?raw=true', 1, ' LierVoiceline2')
 ShowCaption("Oh you survived!", Color3.fromRGB(255,3,251))
 else
-CustomGitSound('https://github.com/cakmay227-svg/random/raw/refs/heads/main/sam%20(15).mp3?raw=true', 1, ' LierVoiceline3')
+CustomGitSound('https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/sam%20(15).mp3?raw=true', 1, ' LierVoiceline3')
 ShowCaption("LOL HOW DID YOU FALL FOR THAT? HAHA! ", Color3.fromRGB(255,3,251))
 
 task.wait(3)

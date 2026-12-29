@@ -205,7 +205,7 @@ StarJug.Activated:Connect(function()
 			task.wait(2)
 			TweenService_upvr:Create(frame, TweenInfo.new(4.5), {BackgroundTransparency = 0.2}):Play()
 			task.spawn(function() 
-				CustomGitSound("https://github.com/cakmay227-svg/random/raw/refs/heads/main/lv_0_20260629145716.mp3?raw=true", 1, "tap1")
+				CustomGitSound("https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/lv_0_20260629145716.mp3?raw=true", 1, "tap1")
 			end) 
 
 			task.wait(5)

@@ -129,7 +129,7 @@ end
 
 task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/pandevuivuiviu2.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/pandevuivuiviu2.mp3?raw=true",
     1,
     "pandemonium",
     "pandemobaba",
@@ -140,7 +140,7 @@ end)
 
 local PushSounds = {
 	CustomGitSound(
-		"https://github.com/cakmay227-svg/random/raw/refs/heads/main/ch%E1%BA%A3o%20_1.mp3",
+		"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/ch%E1%BA%A3o%20_1.mp3",
 		5,
 		"chao_1",
 		"Push1",
@@ -149,7 +149,7 @@ local PushSounds = {
 	),
 
 	CustomGitSound(
-		"https://github.com/cakmay227-svg/random/raw/refs/heads/main/ch%E1%BA%A3o%20_2.mp3",
+		"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/ch%E1%BA%A3o%20_2.mp3",
 		5,
 		"chao_2",
 		"Push2",
@@ -158,7 +158,7 @@ local PushSounds = {
 	),
 
 	CustomGitSound(
-		"https://github.com/cakmay227-svg/random/raw/refs/heads/main/ch%E1%BA%A3o%20_3.mp3",
+		"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/ch%E1%BA%A3o%20_3.mp3",
 		5,
 		"chao_3",
 		"Push3",
@@ -167,7 +167,7 @@ local PushSounds = {
 	),
 
 	CustomGitSound(
-		"https://github.com/cakmay227-svg/random/raw/refs/heads/main/ch%E1%BA%A3o%20_4.mp3",
+		"https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/ch%E1%BA%A3o%20_4.mp3",
 		5,
 		"chao_4",
 		"Push4",

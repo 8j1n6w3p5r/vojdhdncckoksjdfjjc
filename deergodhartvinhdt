@@ -175,7 +175,7 @@ end
 
 task.spawn(function() 
     CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/startingangle.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/startingangle.mp3?raw=true",
     2,
     "starting",
     "startingSound",
@@ -185,7 +185,7 @@ task.spawn(function()
 end) 
 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/h%E1%BA%A3bing%E1%BB%9F_1.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/h%E1%BA%A3bing%E1%BB%9F_1.mp3?raw=true",
     5,
     "screaming",
     "screamingSound",
@@ -201,7 +201,7 @@ end,
     StartBlurLoop()
     
     CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/deathangel.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/deathangel.mp3?raw=true",
     2,
     "moving",
     "movingSound",

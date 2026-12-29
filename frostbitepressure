@@ -594,7 +594,7 @@ end
 		
 		task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/despawn.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/despawn.mp3?raw=true",
     2,
     "despawn",
     "despawnSound",
@@ -872,7 +872,7 @@ end
 
 task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/nomoregames.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/nomoregames.mp3?raw=true",
     3,
     "beat",
     "beatSound",
@@ -883,7 +883,7 @@ end)
 
 task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/start.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/start.mp3?raw=true",
     4,
     "spawn",
     "spawnSound",
@@ -894,7 +894,7 @@ CustomGitSound(
 model.FrostyNew.spawnSound.Ended:Connect(function() 
 task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/cinematic.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/cinematic.mp3?raw=true",
     8,
     "cinematic",
     "cinematicSound",
@@ -918,7 +918,7 @@ task.spawn(function()
 task.wait(0.1)
 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/screaming.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/screaming.mp3?raw=true",
     4,
     "screaming",
     "screamingSound",

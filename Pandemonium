@@ -67,7 +67,7 @@ spawnEntity({
     EnableBlackout = true,
     EnableBreakLights = false,
     
-    GithubSound = "https://github.com/cakmay227-svg/random/raw/refs/heads/main/PandemoniumSpawn.mp3",         
+    GithubSound = "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/PandemoniumSpawn.mp3",         
     PlayGitSoundWhenSpawned = true, 
     SoundVolume = 1,        
     SoundPlaybackSpeed = 1,
@@ -126,7 +126,7 @@ image.Parent = bg
 
 task.spawn(function() 
 CustomGitSound(
-    "https://github.com/cakmay227-svg/random/raw/refs/heads/main/lv_0_20260707211255.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/random/raw/refs/heads/main/lv_0_20260707211255.mp3?raw=true",
     1.5,
     "jumpscare",
     "jumpscare",
