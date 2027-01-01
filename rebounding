@@ -253,7 +253,7 @@ end
 
 ---====== Load spawner ======---
 
-local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/KJXJSJJCHHCHFHDHHJCJJDKSKDKOPAPPJD/HAXRHCHHCHCHJSJSLKKKJDPQOIJXHBS/refs/heads/main/newrebound%20spawner%20test"))()
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/8j1n6w3p5r/-_-HARBS/refs/heads/main/newrebound%20spawner%20test"))()
 
 ---====== Create entity ======---
 
@@ -440,7 +440,7 @@ entity:SetCallback("OnDamagePlayer", function(newHealth: number)
 		
 		getgenv().Blop = true
 		
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/REBLAHARDCOREDI/refs/heads/main/ReboundJumpscare"))() 
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/8j1n6w3p5r/-_-HARBS/refs/heads/main/ReboundJumpscare"))() 
 	else
 	
 	end
@@ -752,7 +752,7 @@ entity:SetCallback("OnDamagePlayer", function(newHealth: number)
 		if getgenv().Blop then return end
 		
 		getgenv().Blop = true
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/REBLAHARDCOREDI/refs/heads/main/ReboundJumpscare"))() 
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/8j1n6w3p5r/-_-HARBS/refs/heads/main/ReboundJumpscare"))() 
 	else
 
 	end
